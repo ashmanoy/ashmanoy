@@ -1,16 +1,14 @@
-## Hi there 👋
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Geo&size=70&duration=4000&pause=5000&color=2691F7&repeat=false&width=600&height=80&lines=Hello%2C+I'm+ashmanoy!+)](https://git.io/typing-svg)
 
-<!--
-**ashmanoy/ashmanoy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+- 🖥️ I'm a grade 12 ICT (Computer Programming) student in Asian College Dumaguete.
+- 🔭 I’m currently working on expanding my skills in programming.
+- 🌱 I’m interested in learning more about software development and cybersecurity.
+- ⚡ Fun fact: I started gaming on the computer since I was 4!
+- 🎼 Another fun fact: I'm very passionate about music lol.
 
-Here are some ideas to get you started:
+## Tech Stack
+Languages
+https://icon.icepanel.io/Technology/svg/C%2B%2B-%28CPlusPlus%29.svg
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
