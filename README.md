@@ -9,6 +9,6 @@
 
 ## Tech Stack
 Languages
-https://icon.icepanel.io/Technology/svg/C%2B%2B-%28CPlusPlus%29.svg
+
 
 
