@@ -1,6 +1,5 @@
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Silkscreen&size=25&duration=2000&pause=4000&color=CEA90D&width=435&lines=I+am+the+godofcookies)](https://git.io/typing-svg)
-
 ## 🙍🏼‍♂️ About Me
 <img width="129" height="22" alt="Filipino" src="https://github.com/user-attachments/assets/c85f4c2f-c11b-4cfc-a9d0-d4f4359d96ab" />
 <img width="129" height="22" alt="Cat Owner" src="https://github.com/user-attachments/assets/15b858e5-2fcd-408a-835d-b7feadd31384" />
