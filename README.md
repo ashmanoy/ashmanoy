@@ -1,5 +1,5 @@
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Geo&size=70&duration=3000&pause=10000&color=2691F7&width=600&height=80&lines=Hello%2C+I'm+ashmanoy!+)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Silkscreen&size=25&duration=2000&pause=4000&color=CEA90D&width=435&lines=I+am+the+godofcookies)](https://git.io/typing-svg)
 
 ## 🙍🏼‍♂️ About Me
 <img width="129" height="22" alt="Filipino" src="https://github.com/user-attachments/assets/c85f4c2f-c11b-4cfc-a9d0-d4f4359d96ab" />
